@@ -1,11 +1,14 @@
 /*
- * Copyright (c) 2024 Your Name
+ * Copyright (c) 2024 Niels Hartmann
  * SPDX-License-Identifier: Apache-2.0
+ *
+ * AC-coupled common-source preamplifier (custom GDS, sky130A).
+ * The analog macro is integrated by Tiny Tapeout; this stub blackboxes it.
  */
 
 `default_nettype none
 
-module tt_um_example (
+module tt_um_ac_pre_amp (
     input  wire       VGND,
     input  wire       VDPWR,    // 1.8v power supply
 //    input  wire       VAPWR,    // 3.3v power supply
